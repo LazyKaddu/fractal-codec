@@ -65,7 +65,7 @@ The codec treats every video frame as the attractor of an **Iterated Function Sy
 
 ### 1. Partitioning
 
-The target frame is partitioned into small, non-overlapping **Range Blocks**:
+The target frame is partitioned into small, non-overlapping **Range Blocks**: 
 
 ```text
 Rᵢ = 4 × 4 pixels
